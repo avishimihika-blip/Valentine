@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day Interactive Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #ffe6e6; text-align: center; }
+        h1 { color: #ff3366; }
+        button { padding: 10px 20px; background-color: #ff3366; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        .message { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Happy Valentine's Day!</h1>
+    <button onclick="showMessage()">Click me for a surprise!</button>
+    <div class="message" id="message"></div>
+
+    <script>
+        function showMessage() {
+            const messages = [
+                "You are loved! 💖",
+                "Sending you hugs! 🤗",
+                "You make my heart smile! 😊",
+                "Love is all around! 🌹",
+                "Happy Valentine's Day! 💌"
+            ];
+            const randomIndex = Math.floor(Math.random() * messages.length);
+            document.getElementById('message').innerText = messages[randomIndex];
+        }
+    </script>
+</body>
+</html>
